@@ -107,7 +107,7 @@
 
 		{ "extn":"mcd", "mime":"application/x-pcs-mcd+xml", "appId":"com.palm.mobitv.app.sprinttv", "streamable":true },
 
-		{ "extn":"ipk", "mime":"application/vnd.webos.ipk", "appId":"org.webosports.app.preware", "streamable":false },
+		{ "extn":"ipk", "mime":"application/vnd.webos.ipk", "appId":"com.palm.app.preware2", "streamable":false },
 		{ "extn":"pdf", "mime":"pdf", "appId":"org.webosports.app.pdf", "streamable":false },
 		{ "extn":"png", "mime":"image/png", "appId":"org.webosports.app.photos", "streamable":false },
 		{ "extn":"svg", "mime":"image/svg", "appId":"org.webosports.app.atlas", "streamable":false }
