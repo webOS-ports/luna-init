@@ -123,7 +123,7 @@
 		{ "url":"^opencontact:", "appId":"com.palm.app.contacts" },
 		{ "url":"^https?:", "appId":"org.webosports.app.atlas"},
 		{ "url":"^data:", "appId":"org.webosports.app.atlas"},
-		{ "url":"^tel:", "appId":"com.palm.app.phone"},
+		{ "url":"^tel:", "appId":"org.webosports.app.phone"},
 		{ "url":"^mobi:", "appId":"com.palm.app.videoplayer"},
 		{ "url":"^mapto:", "appId":"org.webosports.app.maps"},
 		{ "url":"^maploc:", "appId":"org.webosports.app.maps"},
