@@ -53,10 +53,10 @@
 		"keyboard": {
 				"activeLanguage": "en",
 				"enabledLanguages": ["en","de","es","fi","fr","ru","sv","ar","cs","da","he","hu","it","nl","pl","pt","zh"],
-				"autoCapitalization": false,
-				"autoCorrection": false,
+				"autoCapitalization": true,
+				"autoCorrection": true,
 				"predictiveText": true,
-				"spellChecking": false,
+				"spellChecking": true,
 				"keyPressFeedback": false,
 				"keyboardSize": "M"
 		}
