@@ -3,7 +3,8 @@
 
 	"redirects":
 	[
-		{ "url":"^https?://developer.palm.com/appredirect/?", "appId":"com.palm.app.enyo-findapps" }
+		{ "url":"^https?://developer.palm.com/appredirect/?", "appId":"com.palm.app.enyo-findapps" },
+		{ "url":"^https://teams\\.(microsoft|live)\\.com/l/meetup-join/", "appId":"org.webosports.app.messaging" }
 	],
 
 	"resources":
